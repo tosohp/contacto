@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Prevención de Desastres Naturales</title>
+    <style>
+        /* Estilos Generales - Enfoque Alerta y Resiliencia */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #1e2229; /* Fondo oscuro, tono cenizo/tormenta */
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 24px;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            background-color: #2d333f; /* Bloque de concreto/refugio */
+            border-radius: 8px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border-left: 6px solid #e65100; /* Naranja de alerta/emergencia */
+            position: relative;
+        }
+
+        /* Encabezado */
+        h1 {
+            color: #ff9800; /* Color de advertencia visible */
+            margin-bottom: 12px;
+            font-size: 26px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p.subtitle {
+            color: #a0aec0;
+            margin-bottom: 35px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        /* Formulario */
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #cbd5e0;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #4a5568;
+            border-radius: 4px;
+            font-size: 15px;
+            background-color: #1a202c;
+            color: #fff;
+            transition: all 0.25s ease;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #ff9800;
+            box-shadow: 0 0 0 3px rgba(255, 152, 0, 0.2);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        /* Botón Enviar (Estilo de Acción Temprana) */
+        .btn-submit {
+            background-color: #e65100;
+            color: white;
+            border: none;
+            padding: 16px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.2s;
+            margin-top: 10px;
+            box-shadow: 0 4px 12px rgba(230, 81, 0, 0.3);
+        }
+
+        .btn-submit:hover {
+            background-color: #bf360c;
+        }
+
+        /* Botón Regresar enlazado a tu servidor de GitHub */
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            color: #a0aec0;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 25px;
+            transition: color 0.2s;
+        }
+
+        .btn-back:hover {
+            color: #ff9800;
+        }
+
+        .btn-back svg {
+            margin-right: 6px;
+            fill: currentColor;
+        }
+
+        /* Info de Emergencia / Aviso inferior */
+        .emergency-notice {
+            background-color: rgba(230, 81, 0, 0.1);
+            border: 1px solid rgba(230, 81, 0, 0.3);
+            border-radius: 4px;
+            padding: 12px;
+            margin-top: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #ffb74d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Enlace para regresar directo a tu archivo principal -->
+        <a href="https://tosohp.github.io/intex.html" class="btn-back">
+            <svg width="14" height="14" viewBox="0 0 24 24">
+                <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+            </svg>
+            Volver al inicio
+        </a>
+
+        <h1>Centro de Reportes y Ayuda</h1>
+        <p class="subtitle">Utiliza este canal para coordinar brigadas de apoyo, solicitar capacitaciones de prevención de desastres o enviar reportes de zonas vulnerables de tu comunidad.</p>
+
+        <!-- Formulario de Contacto -->
+        <form id="form-contacto-emergencia">
+            <div class="form-group">
+                <label for="name">Nombre o Institución</label>
+                <input type="text" id="name" name="name" placeholder="Ej. Brigada de Rescate Local / Juan Pérez" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico de Contacto</label>
+                <input type="email" id="email" name="email" placeholder="contacto@organizacion.org" required>
+            </div>
+
+            <div class="form-group">
+                <label for="disaster-type">Tipo de Evento / Especialidad</label>
+                <select id="disaster-type" name="disaster-type" required>
+                    <option value="" disabled selected>Selecciona el área de interés</option>
+                    <option value="sismos">Sismos y Terremotos</option>
+                    <option value="huracanes">Huracanes e Inundaciones</option>
+                    <option value="incendios">Incendios Forestales</option>
+                    <option value="capacitacion">Pláticas de Prevención y Simulacros</option>
+                    <option value="voluntariado">Postulación para Voluntariado de Emergencia</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Descripción del Reporte o Mensaje</label>
+                <textarea id="message" name="message" placeholder="Detalla la situación actual de tu zona o la propuesta de prevención..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Reporte de Alerta</button>
+        </form>
+
+        <!-- LEYENDA NUEVA: Se activa al enviar el formulario -->
+        <div id="mensaje-reporte-exito" style="display: none; text-align: center; margin-top: 20px; padding: 15px; background-color: rgba(76, 175, 80, 0.1); border: 1px solid #4caf50; border-radius: 4px;">
+            <h3 style="color: #4caf50; font-weight: bold; text-transform: uppercase;">¡Reporte Recibido con Éxito!</h3>
+            <p style="color: #e2e8f0; font-size: 14px; margin-top: 5px;">Agradecemos tu compromiso con la prevención y la seguridad comunitaria.</p>
+        </div>
+
+        <div class="emergency-notice">
+            <strong>AVISO IMPORTANTE:</strong> This formulario no reemplaza a las líneas de emergencia nacionales. Si te encuentras en una situación de peligro inmediato, llama al 911.
+        </div>
+    </div>
+
+    <script>
+        // Captura el envío para ocultar el formulario y mostrar la leyenda
+        document.getElementById('form-contacto-emergencia').addEventListener('submit', function(event) {
+            event.preventDefault(); // Evita el refresco en blanco
+            this.style.display = 'none'; // Oculta el formulario
+            document.getElementById('mensaje-reporte-exito').style.display = 'block'; // Muestra la leyenda de éxito
+        });
+    </script>
+</body>
+</html>
